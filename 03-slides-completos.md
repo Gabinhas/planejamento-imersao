@@ -1,7 +1,10 @@
 # Sequência Completa de Slides
 
 **Regra:** 1 ideia por slide, sem exceção.
-**Total:** 162 slides distribuídos em 8 etapas.
+
+---
+
+# DIA 1 — Fundamentos e Uso
 
 ---
 
@@ -19,9 +22,9 @@ Não é currículo. É credibilidade.
 "Qual foi a última vez que você deixou de crescer porque não tinha tempo ou dinheiro para contratar mais alguém?"
 
 **Slide 4 — O que você vai sair daqui tendo feito**
-Lista dos 7 artefatos concretos que cada pessoa vai criar ao longo do dia.
+Lista dos 7 artefatos concretos criados ao longo dos dois dias.
 
-**Slide 5 — Como vai funcionar o dia**
+**Slide 5 — Como vai funcionar os dois dias**
 Horários, regras de energia, mentalidade necessária.
 "Você está aqui para fazer, não para assistir."
 
@@ -245,162 +248,199 @@ Analogia: manual de colaborador que evolui com a empresa.
 Artefato: system prompt completo + pacote de contexto.
 
 **Slide 19 — Ponte**
-"Você criou a identidade da sua IA. Agora vamos colocar ela pra trabalhar enquanto você navega na internet."
+"Você criou a identidade da sua IA. Agora vamos ver ela em ação no navegador."
 
 ---
 
-## ETAPA 3 — Claude Chrome *(60 min | 16 slides)*
+## ETAPA 3 — Claude Chrome *(45 min — demonstração | 12 slides)*
+
+> Formato: facilitador demonstra ao vivo. Participantes assistem e anotam casos de uso para a própria empresa.
 
 **Slide 1 — O problema desta etapa**
 "Você passa horas lendo sites, analisando concorrentes, resumindo documentos. Esse tempo nunca volta."
 
 **Slide 2 — O custo semanal da pesquisa manual**
 Gestor médio: 6 horas/semana em pesquisa e leitura.
-Com Claude Chrome: menos de 1 hora. Diferença anual em horas e em reais.
+Com Claude Chrome: menos de 1 hora. Diferença anual em reais.
 
 **Slide 3 — O que é Claude Chrome**
 A extensão do Claude no navegador.
-Qualquer página que você abrir, a IA pode ler, analisar e agir sobre ela.
+Qualquer página aberta: a IA lê, analisa e age.
 
-**Slide 4 — Instalação**
-Passo a passo visual. QR code para Chrome Web Store.
-*(Pausa: todos instalam — 3 minutos)*
+**Slide 4 — Como o system prompt da sua empresa se ativa aqui**
+O contexto criado na Etapa 2 funciona dentro do Chrome.
+A IA que navega já sabe quem é sua empresa.
 
-**Slide 5 — Ativando o contexto da sua empresa no Chrome**
-Como conectar o system prompt da Etapa 2 à extensão.
-A partir de agora, a IA que navega sabe quem é sua empresa.
+**Slide 5 — Demo: resumindo qualquer página em 30 segundos**
+Facilitador abre artigo longo → prompt → resumo em bullets.
 
-**Slide 6 — Caso de uso: resumir qualquer página**
-Demo ao vivo. Artigo longo → resumo em 5 bullets → 2 segundos.
-
-**Slide 7 — Caso de uso: analisar concorrente**
+**Slide 6 — Demo: analisando um concorrente ao vivo**
 Abre site de concorrente.
 Prompt: "Analise proposta de valor, preços visíveis, diferenciais e pontos fracos."
 
-**Slide 8 — Caso de uso: extrair dados de documentos**
-PDF de contrato, relatório, tabela online.
-Prompt: "Extraia as cláusulas de multa e reajuste deste contrato."
+**Slide 7 — Demo: extraindo cláusulas de um contrato**
+PDF de contrato aberto no navegador.
+Prompt: "Extraia as cláusulas de multa, reajuste e rescisão."
 
-**Slide 9 — Caso de uso: analisar reviews de clientes**
+**Slide 8 — Demo: analisando reviews de clientes**
 Reclame Aqui ou Google Reviews de concorrente.
 Prompt: "Liste as 5 principais reclamações e o que revelam sobre a operação."
 
-**Slide 10 — Caso de uso: briefing de reunião em 10 minutos**
-Pesquisa rápida antes de reunião importante.
-Resultado: entra preparado sem perder uma hora de pesquisa.
+**Slide 9 — Demo: capturando dados distribuídos em múltiplas páginas**
+Navegação em site de fornecedor.
+Resultado: lista consolidada de produtos e preços em segundos.
 
-**Slide 11 — Caso de uso: navegar por partes específicas de um site**
-Extrair informações distribuídas em múltiplas páginas de uma vez.
-Exemplo: todos os produtos e preços de um site de fornecedor.
-
-**Slide 12 — Caso de uso: agente de WhatsApp e redes sociais**
-Capturar histórico de conversa no WhatsApp Web.
+**Slide 10 — Demo: agente no WhatsApp Web**
+Captura histórico de conversa.
 Prompt: "Com base nessa conversa e no contexto da minha empresa, gere a resposta ideal."
 
-**Slide 13 — Prática: análise de concorrente ao vivo**
-"Escolha um concorrente real. Abra o site. Use o Chrome para gerar uma análise de 1 página."
-Timer: 10 minutos.
+**Slide 11 — O que você pode fazer com isso amanhã**
+Lista de aplicações imediatas por área: vendas, marketing, operações, compras, atendimento.
+"Anote 1 caso de uso para a sua empresa."
 
-**Slide 14 — Compartilhando os resultados**
-2–3 participantes mostram o que descobriram.
-"O que a IA identificou que vocês não tinham percebido?"
-
-**Slide 15 — Win desta etapa**
-"Você fez em 10 minutos uma análise que levaria um dia inteiro de pesquisa manual."
-
-**Slide 16 — Ponte**
-"Você usa IA para consumir informação mais rápido. Agora vamos fazer a IA trabalhar ativamente com você — como um colaborador que executa tarefas."
+**Slide 12 — Ponte**
+"Você viu a IA funcionando no navegador. Agora vamos ver ela funcionando como parte do seu time."
 
 ---
 
-## ETAPA 4 — Claude Cowork *(90 min | 19 slides)*
+## ETAPA 4 — Claude Cowork *(60 min — demonstração | 14 slides)*
+
+> Formato: facilitador demonstra ao vivo. Participantes assistem e mapeiam fluxos para a própria empresa.
 
 **Slide 1 — O problema desta etapa**
-"Ferramentas são passivas. Você abre, digita, espera. Um colaborador de IA é diferente — você delega, ele executa, você revisa."
+"Ferramentas são passivas. Um colaborador de IA é ativo — você delega, ele executa, você revisa."
 
 **Slide 2 — Usar IA vs Trabalhar com IA**
-Usar: você faz a tarefa com ajuda da IA.
-Trabalhar com: você delega a tarefa e gerencia o resultado.
+Usar: você faz a tarefa com ajuda.
+Trabalhar com: você delega e gerencia o resultado.
 Essa diferença vale horas por semana.
 
 **Slide 3 — O que é Claude Cowork**
-Definição direta. O que muda em relação ao Claude normal.
-Onde fica, como acessa.
+Definição direta. O que muda em relação ao Claude normal. Onde fica, como acessa.
 
 **Slide 4 — A estrutura de uma delegação eficiente**
-Três partes: Quem você é (contexto) + O que precisa (tarefa) + Como quer receber (formato).
+Três partes: Contexto + Tarefa + Formato de saída.
 Exemplo preenchido com caso real.
 
-**Slide 5 — Delegação fraca vs delegação forte**
-Mesmo pedido, dois prompts diferentes, dois resultados diferentes.
-Visual lado a lado.
+**Slide 5 — O que a IA executa bem quando você delega**
+E-mails, relatórios, análises, documentos, rotinas, follow-ups, atas, propostas.
 
-**Slide 6 — O que a IA executa bem quando você delega**
-E-mails, relatórios, análises, documentos, rotinas, follow-ups, atas, propostas, onboardings.
+**Slide 6 — Demo: gestão de e-mails**
+Caixa de 50 e-mails → prioridades + rascunhos de resposta em 5 minutos.
 
-**Slide 7 — O que ainda precisa de você**
-Decisão estratégica, relacionamento humano, julgamento emocional.
-Onde você deve estar focado — e não estava, porque estava no operacional.
+**Slide 7 — Demo: relatório semanal automático**
+Dados de vendas da semana → relatório executivo formatado em 2 minutos.
 
-**Slide 8 — Fluxo 1: gestão de e-mails**
-Como delegar triagem, categorização e rascunho de resposta para IA.
-Demo: caixa de 50 e-mails → prioridades + respostas em 5 minutos.
+**Slide 8 — Demo: documentação de reunião**
+Transcrição curta → ata estruturada com próximos passos, responsáveis e prazos.
 
-**Slide 9 — Fluxo 2: relatórios automáticos**
-Dados entram → IA processa → relatório formatado sai.
-Demo: dados de vendas da semana → relatório executivo em 2 minutos.
+**Slide 9 — Demo: proposta comercial**
+Briefing do cliente → proposta no template da empresa, no tom do system prompt.
 
-**Slide 10 — Fluxo 3: documentação de reuniões**
-Você faz a reunião. A IA gera ata, próximos passos, responsáveis, prazos.
-Demo: transcrição curta → documento estruturado.
+**Slide 10 — Demo: atendimento inicial via WhatsApp**
+Triagem inteligente antes do humano entrar. Tom e limite definidos pelo system prompt.
 
-**Slide 11 — Fluxo 4: propostas comerciais**
-Briefing do cliente entra → proposta no template da empresa sai.
-Com o system prompt da Etapa 2 ativo, o tom já é o da empresa.
-
-**Slide 12 — Fluxo 5: atendimento inicial via WhatsApp**
-IA faz a triagem antes do humano entrar.
-Não é chatbot frio — é qualificação inteligente no tom da empresa.
-
-**Slide 13 — O system prompt da Etapa 2 muda tudo aqui**
-Com contexto: a IA já sabe tom, produto, limitações — zero retrabalho.
-Sem contexto: você explica tudo do zero em cada conversa.
-
-**Slide 14 — O maior obstáculo: o time não adere**
+**Slide 11 — O maior obstáculo: o time não adere**
 Por que acontece: medo de substituição, inércia, falta de clareza.
 Como quebrar cada um desses bloqueios.
 
-**Slide 15 — A regra para o time: não mude a ferramenta, mude a tarefa**
+**Slide 12 — A regra para o time: não mude a ferramenta, mude a tarefa**
 Não peça para o time "aprender IA".
 Peça para o time "me entregue esse relatório usando IA".
-A tarefa é a mesma. A IA é o meio.
 
-**Slide 16 — Como documentar os fluxos para o time**
-Playbook simples: tarefa + prompt padrão + como revisar o resultado.
-Quanto mais simples, maior a adesão.
+**Slide 13 — O que você pode implementar com isso amanhã**
+"Anote 1 fluxo de trabalho que você vai delegar para IA esta semana."
 
-**Slide 17 — Prática: delegando uma tarefa real agora**
-"Escolha uma tarefa recorrente sua ou do seu time. Monte a estrutura de delegação e execute agora."
-Timer: 15 minutos.
-
-**Slide 18 — Win desta etapa**
-"Você acabou de contratar um colaborador que trabalha 24/7, não falta, não pede aumento e executa no tom da sua empresa."
-Artefato: playbook com 5 fluxos de delegação mapeados.
-
-**Slide 19 — Ponte**
-"Você tem um colaborador de IA. Agora vamos criar as ferramentas que ele vai operar — e que seu time vai acessar online."
+**Slide 14 — Ponte**
+"Você viu a IA trabalhando como colaborador. Agora vamos ver ela criando apresentações do zero."
 
 ---
 
-## ETAPA 5 — Claude Code *(90 min | 19 slides)*
+## ETAPA 5 — Apresentações com IA *(60 min | 16 slides)*
 
 **Slide 1 — O problema desta etapa**
-"Você tem uma ideia de ferramenta. Mas depende de dev, agência, prazo, orçamento. Hoje isso acaba."
+"Criar uma apresentação profissional leva horas de design, organização e escrita. Com IA: minutos."
 
-**Slide 2 — O custo real de depender de terceiros**
-Landing page: R$5.000 e 30 dias.
-Dashboard: R$15.000 e 60 dias.
-Com Claude Code: hoje, de graça, sem saber programar.
+**Slide 2 — As 3 ferramentas desta etapa**
+NotebookLM / Gamma / ChatGPT · Claude · Gemini para PPTX.
+Cada uma para um momento diferente.
+
+**Slide 3 — O que é NotebookLM**
+Ferramenta do Google que transforma documentos em materiais interativos.
+Você carrega — ela organiza, resume, responde e até gera podcast.
+
+**Slide 4 — O que você pode colocar no NotebookLM**
+PDFs, Google Docs, sites, vídeos do YouTube, arquivos de áudio.
+Tudo vira uma base de conhecimento navegável.
+
+**Slide 5 — Casos de uso do NotebookLM para gestores**
+- Resumir relatório de 80 páginas em 5 minutos
+- Criar guia de onboarding a partir dos manuais da empresa
+- Gerar podcast automático de um documento técnico para o time ouvir no carro
+- Estudar contrato antes de reunião
+
+**Slide 6 — Demo ao vivo: NotebookLM**
+Upload de documento real → geração de áudio overview + guia estruturado.
+Resultado visível em tempo real.
+
+**Slide 7 — O que é Gamma**
+Gerador de apresentações com IA — design, conteúdo e estrutura ao mesmo tempo.
+Você descreve o tema → Gamma cria slides completos e bonitos.
+
+**Slide 8 — Casos de uso do Gamma**
+- Proposta comercial para cliente
+- Pitch para investidores
+- Treinamento interno do time
+- Relatório executivo mensal
+- Apresentação de produto ou serviço
+
+**Slide 9 — Como o Gamma usa o contexto da sua empresa**
+Você cola o system prompt criado na Etapa 2 no Gamma.
+A apresentação já sai no tom e com o posicionamento da empresa.
+
+**Slide 10 — Demo ao vivo: Gamma**
+Facilitador cria uma apresentação completa ao vivo na frente da sala.
+Tempo: menos de 5 minutos.
+
+**Slide 11 — Gerando PPTX com Claude e ChatGPT**
+Claude ou ChatGPT estruturam o roteiro completo: título de cada slide + conteúdo + notas do apresentador.
+Você exporta direto para o PowerPoint ou Google Slides.
+
+**Slide 12 — Gemini + Google Slides: integração direta**
+Gemini cria apresentações dentro do Google Workspace.
+Sem copiar e colar — a apresentação nasce no Slides.
+
+**Slide 13 — Quando usar cada ferramenta**
+Tabela rápida:
+- NotebookLM → processar documentos e gerar materiais de estudo
+- Gamma → criar apresentação do zero com design pronto
+- Claude/ChatGPT → roteiro detalhado para montar você mesmo
+- Gemini → apresentação direto no Google Slides
+
+**Slide 14 — Prática: criando uma apresentação real agora**
+"Escolha um tema real: proposta para cliente, relatório do mês ou treinamento do time."
+Use Gamma com o contexto da sua empresa. Timer: 10 minutos.
+
+**Slide 15 — Win desta etapa**
+"Você criou uma apresentação profissional em menos de 10 minutos."
+Antes: meio dia de trabalho. Agora: uma instrução.
+
+**Slide 16 — Encerramento do Dia 1**
+"Você encerra hoje com a identidade da sua IA criada, ferramentas vistas funcionando e uma apresentação no bolso. Amanhã você constrói."
+
+---
+
+# DIA 2 — Criação e Publicação
+
+---
+
+## ETAPA 6 — Claude Code *(120 min | 22 slides)*
+
+**Slide 1 — Abertura do Dia 2**
+"Ontem você entendeu e viu. Hoje você cria. Sai daqui com uma ferramenta no ar."
+
+**Slide 2 — O problema desta etapa**
+"Você tem uma ideia de ferramenta. Peça para uma agência: R$5.000 e 30 dias. Com Claude Code: hoje, de graça."
 
 **Slide 3 — O que é Claude Code**
 O Claude que escreve, executa e corrige código.
@@ -408,14 +448,14 @@ Você descreve o que quer em português. Ele constrói.
 
 **Slide 4 — Você não precisa saber programar**
 Claude Code não exige que você entenda o código.
-Exige que você saiba descrever o que quer — e você já aprendeu isso nas etapas anteriores.
+Exige que você saiba descrever o que quer — e você já aprendeu isso ontem.
 
 **Slide 5 — O que você pode criar**
 Dashboards, sistemas de proposta, automações de relatório, formulários inteligentes, mini-SaaS, chatbots, integrações entre ferramentas.
 
 **Slide 6 — O que é MCP**
 Model Context Protocol: o sistema que permite ao Claude se conectar com ferramentas externas.
-Analogia: "É o cabo USB da IA — conecta ela a qualquer ferramenta que você já usa."
+Analogia: "O cabo USB da IA — conecta ela a qualquer ferramenta que você já usa."
 
 **Slide 7 — O que muda com MCP ativo**
 Sem MCP: Claude gera código, você executa.
@@ -453,26 +493,38 @@ Imperfeito e no ar vale mais que perfeito no computador.
 **Slide 15 — Como o Claude Code lê documentação e se integra a qualquer ferramenta**
 Você cola o link da documentação da API.
 Claude Code lê, entende e escreve a integração.
-Exemplo ao vivo: integração com ferramenta real.
 
-**Slide 16 — Prática: construindo sua ferramenta**
-"Escolha 1 dos problemas que mapeou na Etapa 0. Use o prompt base. Vamos construir."
-Facilitador faz ao vivo. Participantes replicam com seus próprios casos.
-
-**Slide 17 — Como ir melhorando a ferramenta progressivamente**
+**Slide 16 — Como ir melhorando a ferramenta progressivamente**
 Cada rodada de melhoria começa com: "Agora adicione [X] na ferramenta."
 Sem precisar reescrever do zero.
 
-**Slide 18 — Win desta etapa**
+**Slide 17 — Prática: escolhendo o problema que você vai resolver**
+"Volte para o diagnóstico do Dia 1. Escolha 1 dos 3 maiores problemas mapeados."
+Timer: 5 minutos de definição antes de começar a construir.
+
+**Slide 18 — Prática: construindo sua ferramenta**
+Facilitador faz ao vivo com caso real. Participantes replicam com os próprios casos.
+Timer: 40 minutos de construção guiada.
+
+**Slide 19 — Revisão intermediária**
+Cada participante mostra em que ponto está.
+Facilitador ajuda quem travou.
+
+**Slide 20 — Como conectar o system prompt da empresa à ferramenta**
+"A ferramenta que você criou pode responder no tom da sua empresa."
+Demo: integrando o system prompt da Etapa 2 ao código.
+
+**Slide 21 — Subindo o projeto no GitHub**
+Passo a passo ao vivo. Todos acompanham.
+Resultado: projeto salvo e versionado no GitHub de cada participante.
+
+**Slide 22 — Win desta etapa**
 "Você criou uma ferramenta funcional que resolve um problema real da sua empresa."
 Valor equivalente: R$3k–R$15k em desenvolvimento terceirizado.
 
-**Slide 19 — Ponte**
-"Você criou a ferramenta e salvou no GitHub. Agora vamos publicar na internet para que qualquer pessoa do seu time acesse."
-
 ---
 
-## ETAPA 6 — Vercel e Supabase *(60 min | 15 slides)*
+## ETAPA 7 — Vercel e Supabase *(60 min | 15 slides)*
 
 **Slide 1 — O problema desta etapa**
 "Você criou uma ferramenta incrível. Mas ela está só no seu computador. Isso não escala."
@@ -487,7 +539,7 @@ Você para de ser o gargalo.
 Gratuito para começar. Usado por empresas bilionárias.
 
 **Slide 4 — Como Vercel e GitHub se conectam**
-Você subiu o código no GitHub (Etapa 5). Vercel lê esse repositório e publica.
+Você subiu o código no GitHub. Vercel lê e publica.
 Cada melhoria que você sobe: Vercel atualiza o site automaticamente.
 
 **Slide 5 — Criando conta no Vercel**
@@ -496,15 +548,14 @@ Passo a passo visual ao vivo.
 
 **Slide 6 — Conectando o projeto do GitHub ao Vercel**
 Passo a passo ao vivo. 3 cliques.
-Resultado: cada participante tem uma URL pública da ferramenta criada na Etapa 5.
+Resultado: cada participante tem uma URL pública funcionando.
 
 **Slide 7 — Sua ferramenta está no ar**
-Momento de celebração: mostrar as URLs funcionando na tela.
+Momento de celebração: mostrar as URLs na tela.
 "Você acabou de publicar sua primeira ferramenta na internet."
 
 **Slide 8 — O problema que o Supabase resolve**
 Sua ferramenta funciona, mas não salva nada. Cada vez que fecha, tudo some.
-Para guardar dados, você precisa de banco de dados.
 
 **Slide 9 — O que é Supabase**
 "O banco de dados sem servidor — você cria, configura e usa sem saber nada de infraestrutura."
@@ -526,16 +577,16 @@ Passo a passo ao vivo com Claude Code fazendo a integração.
 Resultado: a ferramenta agora salva dados no banco.
 
 **Slide 14 — Win desta etapa**
-"Você tem uma ferramenta publicada, com banco de dados, acessível por qualquer pessoa do seu time — e você fez isso sozinho, em uma tarde."
+"Você tem uma ferramenta publicada, com banco de dados, acessível por qualquer pessoa do seu time."
 
 **Slide 15 — Ponte**
-"Você tem ferramentas online. Agora vamos montar o plano de como isso entra de verdade na rotina da sua empresa."
+"Você tem tudo no ar. Agora vamos montar o plano de como isso entra de verdade na rotina da sua empresa."
 
 ---
 
-## ETAPA 7 — Fechamento *(45 min | 11 slides)*
+## ETAPA 8 — Fechamento *(45 min | 11 slides)*
 
-**Slide 1 — O que você criou hoje**
+**Slide 1 — O que você criou nos dois dias**
 Lista visual dos 7 artefatos — um por um, com destaque visual.
 
 **Slide 2 — Apresentação dos projetos**
