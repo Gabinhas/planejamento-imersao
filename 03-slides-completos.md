@@ -8,34 +8,56 @@
 
 ---
 
-## ETAPA 0 — Diagnóstico *(45 min | 15 slides)*
+## ETAPA 0 — Diagnóstico *(45 min | 20 slides)*
 
-**Slide 1 — Abertura: título de impacto**
-"O dia em que sua empresa parou de pagar por trabalho que a IA já faz."
+**Slide 1 — Título de abertura**
+"A era em que pequenas empresas têm o poder operacional das grandes."
 Nome do evento, data, cidade.
 
 **Slide 2 — Apresentação do facilitador**
 Foto + 3 linhas: quem é, o que construiu, por que está nessa sala.
 Não é currículo. É credibilidade.
 
-**Slide 3 — Uma pergunta antes de começar**
-"Qual foi a última vez que você deixou de crescer porque não tinha tempo ou dinheiro para contratar mais alguém?"
+**Slide 3 — A pergunta do dia**
+"O que você faria com 20 horas a mais por semana para focar só no que faz a empresa crescer?"
+Deixa a pergunta no ar. Não precisa de resposta agora — vai ser respondida ao longo dos dois dias.
 
-**Slide 4 — O que você vai sair daqui tendo feito**
-Lista dos 7 artefatos concretos criados ao longo dos dois dias.
+**Slide 4 — O que você vai construir nos dois dias**
+Lista dos 7 artefatos concretos que cada pessoa vai criar.
+"Você não sai daqui sabendo mais. Você sai com coisas funcionando."
 
 **Slide 5 — Como vai funcionar os dois dias**
 Horários, regras de energia, mentalidade necessária.
 "Você está aqui para fazer, não para assistir."
 
-**Slide 6 — O problema central**
-"Seu time faz hoje tarefas que a IA já resolve. Você está pagando salário por isso."
+**Slide 6 — A virada que já está acontecendo**
+Empresas que adotaram IA já estão operando com a estrutura de uma empresa 5x maior — com o mesmo time.
+Isso não é tendência futura. Está acontecendo agora.
 
-**Slide 7 — A fórmula do custo invisível**
-*(horas da tarefa × frequência semanal × 52 × custo/hora do colaborador)*
-Exemplo preenchido com números de uma empresa de 5 pessoas. Número anual em destaque.
+**Slide 7 — O que isso significa em números reais**
+- Tarefas repetitivas: redução de 60–80% no tempo de execução
+- Conteúdo que levava 1 dia: 30 minutos
+- Atendimento que exigia 3 pessoas: 1 pessoa + IA
+- Relatórios semanais: gerados em tempo real, sem esforço humano
 
-**Slide 8 — Nível 1: o que você resolve só com Claude**
+**Slide 8 — A alavancagem que a IA entrega**
+Não é sobre fazer mais com mais. É sobre fazer mais com o mesmo.
+Mesma equipe. Mesma estrutura. Resultado multiplicado.
+
+**Slide 9 — A janela de oportunidade**
+Quem adota agora tem 2–3 anos de vantagem competitiva antes que isso vire padrão de mercado.
+Não é sobre ser o primeiro — é sobre não ser o último.
+
+**Slide 10 — O que separa empresas que crescem das que trabalham muito**
+As que crescem têm sistemas.
+As que trabalham muito têm pessoas fazendo trabalho de sistema.
+IA é o sistema que faltava.
+
+**Slide 11 — Dinâmica: mapeie suas tarefas**
+"Anote as 5 tarefas mais repetitivas do seu time. Para cada uma: tempo gasto, frequência semanal, quem executa."
+Timer visível na tela: 5 minutos.
+
+**Slide 12 — Nível 1: o que você resolve só com Claude**
 10 tipos de tarefa resolvíveis direto no chat:
 1. Redigir e-mails, propostas e comunicações internas
 2. Criar roteiros de conteúdo para redes sociais
@@ -48,7 +70,7 @@ Exemplo preenchido com números de uma empresa de 5 pessoas. Número anual em de
 9. Elaborar perguntas para entrevistas de contratação
 10. Criar políticas e procedimentos internos
 
-**Slide 9 — Nível 2: o que você resolve com Claude Chrome**
+**Slide 13 — Nível 2: o que você resolve com Claude Chrome**
 10 tipos de tarefa resolvíveis no navegador:
 1. Analisar site e estratégia de concorrentes
 2. Resumir qualquer página da internet em 30 segundos
@@ -61,7 +83,7 @@ Exemplo preenchido com números de uma empresa de 5 pessoas. Número anual em de
 9. Extrair cláusulas importantes de contratos em PDF
 10. Capturar e estruturar dados de sites e formulários
 
-**Slide 10 — Nível 3: o que você resolve com Claude Cowork**
+**Slide 14 — Nível 3: o que você resolve com Claude Cowork**
 10 tipos de tarefa com IA como colaborador ativo:
 1. Gerenciar e priorizar caixa de e-mails
 2. Criar relatórios semanais automaticamente
@@ -74,7 +96,7 @@ Exemplo preenchido com números de uma empresa de 5 pessoas. Número anual em de
 9. Análise recorrente de dados de vendas
 10. Suporte interno ao time com base de conhecimento da empresa
 
-**Slide 11 — Nível 4: o que você cria com Claude Code**
+**Slide 15 — Nível 4: o que você cria com Claude Code**
 10 tipos de ferramenta que você pode construir:
 1. Dashboard de performance do negócio em tempo real
 2. Sistema de geração automática de propostas comerciais
@@ -87,27 +109,32 @@ Exemplo preenchido com números de uma empresa de 5 pessoas. Número anual em de
 9. Plataforma de onboarding de novos colaboradores
 10. Mini-SaaS para resolver um problema específico do seu nicho
 
-**Slide 12 — Dinâmica: mapeie suas tarefas**
-"Anote as 5 tarefas mais repetitivas do seu time. Para cada uma: tempo gasto, frequência semanal, quem executa."
-Timer visível na tela: 5 minutos.
-
-**Slide 13 — App de diagnóstico**
+**Slide 16 — App de diagnóstico**
 QR code / link do app.
 "Selecione as soluções que se aplicam à sua empresa. O app calcula o impacto financeiro automaticamente."
 *(app a ser desenvolvido)*
 
-**Slide 14 — O que você acabou de descobrir**
-"Você não tem problema de falta de tempo. Você tem problema de alocação."
+**Slide 17 — A fórmula do impacto real**
+*(horas da tarefa × frequência semanal × 52 × custo/hora do colaborador)*
+Exemplo preenchido com números de uma empresa de 5 pessoas.
+"Esse número é o quanto você pode redirecionar para crescimento."
 
-**Slide 15 — Ponte**
-"Agora que você sabe o que custa, vamos entender como funciona o sistema que vai resolver isso."
+**Slide 18 — O que você acabou de mapear**
+"Você acabou de identificar onde sua empresa pode ganhar velocidade, reduzir custo e alavancar resultado."
+Não é problema — é oportunidade esperando para ser capturada.
+
+**Slide 19 — Isso tudo começa agora**
+"Cada etapa daqui para frente resolve uma dessas oportunidades. Vamos começar."
+
+**Slide 20 — Ponte**
+"Agora que você sabe onde estão as oportunidades, vamos entender o sistema que vai capturá-las."
 
 ---
 
 ## ETAPA 1 — Base Quaia: O Ecossistema de IA *(90 min | 20 slides)*
 
-**Slide 1 — O problema desta etapa**
-"Você já ouviu falar em ChatGPT, Claude, Gemini. Na prática, usa um pouco de tudo e não usa nada direito."
+**Slide 1 — O que muda nesta etapa**
+"Existem dezenas de ferramentas de IA. Você vai sair daqui sabendo exatamente qual usar, quando e para quê — e já vai usar uma delas antes de sair desta etapa."
 
 **Slide 2 — Como um modelo de linguagem funciona**
 Analogia: "Imagine um leitor que consumiu toda a internet, todos os livros e todos os documentos já escritos. Quando você pergunta, ele responde com base em tudo isso."
@@ -183,12 +210,12 @@ Passo a passo visual. Prática rápida: cada um cria 1 skill para a tarefa mais 
 
 ## ETAPA 2 — Fine-tuning e Contexto *(90 min | 19 slides)*
 
-**Slide 1 — O problema desta etapa**
-"Toda vez que você abre uma IA nova, começa do zero. Ela não sabe quem você é, quem é seu cliente, qual é seu produto."
+**Slide 1 — O que muda nesta etapa**
+"Imagine uma IA que já conhece sua empresa, seu cliente, seu tom — e responde como se fosse parte do time há anos. É isso que você vai criar agora."
 
-**Slide 2 — O custo de repetir contexto toda vez**
-Tempo médio para explicar contexto por conversa × conversas por semana × 52 semanas.
-Número visual. Isso é evitável.
+**Slide 2 — O que você ganha ao treinar a IA com sua empresa**
+Sem treinamento: você explica o contexto toda conversa, corrige o tom, ajusta o formato.
+Com treinamento: a IA já sabe. Você só pede.
 
 **Slide 3 — O que é fine-tuning em linguagem simples**
 "É como contratar um funcionário e dar a ele um treinamento intensivo sobre a empresa antes de ele começar."
@@ -256,12 +283,12 @@ Artefato: system prompt completo + pacote de contexto.
 
 > Formato: facilitador demonstra ao vivo. Participantes assistem e anotam casos de uso para a própria empresa.
 
-**Slide 1 — O problema desta etapa**
-"Você passa horas lendo sites, analisando concorrentes, resumindo documentos. Esse tempo nunca volta."
+**Slide 1 — O que muda nesta etapa**
+"Pesquisa que levava um dia inteiro agora leva 10 minutos. Vamos ver isso acontecendo ao vivo — em sites reais, com dados reais."
 
-**Slide 2 — O custo semanal da pesquisa manual**
-Gestor médio: 6 horas/semana em pesquisa e leitura.
-Com Claude Chrome: menos de 1 hora. Diferença anual em reais.
+**Slide 2 — O ganho semanal com Claude Chrome**
+Gestor médio gasta 6 horas/semana em pesquisa e leitura.
+Com Claude Chrome: menos de 1 hora. Isso é meio dia de trabalho devolvido toda semana.
 
 **Slide 3 — O que é Claude Chrome**
 A extensão do Claude no navegador.
@@ -307,13 +334,13 @@ Lista de aplicações imediatas por área: vendas, marketing, operações, compr
 
 > Formato: facilitador demonstra ao vivo. Participantes assistem e mapeiam fluxos para a própria empresa.
 
-**Slide 1 — O problema desta etapa**
-"Ferramentas são passivas. Um colaborador de IA é ativo — você delega, ele executa, você revisa."
+**Slide 1 — O que muda nesta etapa**
+"Imagine ter um colaborador disponível 24/7 que executa tarefas, não só responde perguntas. Que nunca falta, nunca erra de tom e custa zero. É isso que você vai ver agora."
 
 **Slide 2 — Usar IA vs Trabalhar com IA**
-Usar: você faz a tarefa com ajuda.
-Trabalhar com: você delega e gerencia o resultado.
-Essa diferença vale horas por semana.
+Usar: você faz a tarefa com ajuda da IA.
+Trabalhar com: você delega a tarefa e gerencia o resultado.
+Essa diferença vale horas por semana — e é o que separa quem alavanca de quem só usa.
 
 **Slide 3 — O que é Claude Cowork**
 Definição direta. O que muda em relação ao Claude normal. Onde fica, como acessa.
@@ -358,8 +385,8 @@ Peça para o time "me entregue esse relatório usando IA".
 
 ## ETAPA 5 — Apresentações com IA *(60 min | 16 slides)*
 
-**Slide 1 — O problema desta etapa**
-"Criar uma apresentação profissional leva horas de design, organização e escrita. Com IA: minutos."
+**Slide 1 — O que muda nesta etapa**
+"Apresentação profissional completa — design, estrutura e conteúdo — em menos de 5 minutos. Do zero ao slide. Sem designer, sem copywriter, sem esforço."
 
 **Slide 2 — As 3 ferramentas desta etapa**
 NotebookLM / Gamma / ChatGPT · Claude · Gemini para PPTX.
@@ -426,7 +453,8 @@ Use Gamma com o contexto da sua empresa. Timer: 10 minutos.
 Antes: meio dia de trabalho. Agora: uma instrução.
 
 **Slide 16 — Encerramento do Dia 1**
-"Você encerra hoje com a identidade da sua IA criada, ferramentas vistas funcionando e uma apresentação no bolso. Amanhã você constrói."
+"Você saiu do Dia 1 com a identidade da sua IA criada, viu ao vivo o que ela é capaz de fazer e criou sua primeira apresentação com IA.
+Amanhã você constrói ferramentas que vão direto para o ar."
 
 ---
 
