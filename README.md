@@ -13,19 +13,20 @@ Repositório de planejamento estratégico e de conteúdo para a imersão presenc
 
 ## Divisão em Dois Dias
 
-### Dia 1 — Fundamentos e Uso
-> Entender, personalizar, usar e apresentar com IA
+### Dia 1 — I.A para Negócios
+> Do zero ao domínio completo do ecossistema de I.A
 
-| # | Etapa | Duração |
+| # | Bloco | Duração |
 |---|-------|---------|
-| 0 | Diagnóstico: quanto custa não usar IA | 45 min |
-| 1 | Base Quaia: o ecossistema de IA | 90 min |
-| 2 | Fine-tuning e Contexto: sua IA do seu jeito | 90 min |
-| 3 | Claude Chrome: demonstração | 45 min |
-| 4 | Claude Cowork: demonstração | 60 min |
-| 5 | Apresentações com IA: NotebookLM, Gamma e PPTX | 60 min |
+| Abertura | Três provocações + compromisso + currículo | 20 min |
+| 1 | O que é I.A e quais existem | 40 min |
+| 2 | Comunicando com I.A: prompts e os 10 mandamentos | 50 min |
+| 3 | Contratos e utilização avançada: Skills, Gems, GPTs | 35 min |
+| 4 | Fine-tuning e contexto: system prompt da empresa | 60 min |
+| 5 | Criando apresentações com I.A | 60 min |
+| 6 | Agentes de I.A: navegadores e de computador | 60 min |
 
-**Total Dia 1:** ~6h de conteúdo
+**Total Dia 1:** ~6h de conteúdo (64 slides)
 
 ### Dia 2 — Criação e Publicação
 > Criar ferramentas reais, publicar e operar

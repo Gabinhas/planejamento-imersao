@@ -4,134 +4,112 @@ A lógica de progressão é: **entender → personalizar → ver funcionando →
 
 ---
 
-# DIA 1 — Fundamentos e Uso
+# DIA 1 — I.A para Negócios
 
 ---
 
-## ETAPA 0 — Diagnóstico: "Quanto custa sua empresa não usar IA hoje" *(45 min)*
+## ABERTURA *(~20 min)*
 
-**Problema que abre:** Seu time faz tarefas que já poderiam ser automatizadas. Você está pagando salário pra isso.
+**Abertura:** Três perguntas provocativas em sequência para criar o estado certo — tensão, reconhecimento, abertura.
+- "Você sente que pode extrair mais da I.A?"
+- "Você acha que aprender tudo que precisaria demoraria muito?"
+- "Você acredita que existem lacunas no que sabe sobre I.A?"
 
-**Conteúdo:**
-- Apresentação, introdução e abertura emocional
-- Dinâmica: cada pessoa mapeia as 5 tarefas mais repetitivas do time (tempo × frequência × salário médio)
-- Lista de atividades que a IA consegue resolver, dividida em 4 níveis:
-  - **Nível 1 — Só Claude:** 10 soluções via chat direto
-  - **Nível 2 — Claude Chrome:** 10 soluções no navegador
-  - **Nível 3 — Claude Cowork:** 10 soluções com IA como colaborador
-  - **Nível 4 — Claude Code:** 10 ferramentas/sistemas criáveis
-- Visão geral do que é possível hoje
+**Compromisso do facilitador:** preencher todas as lacunas, entregar as ferramentas certas e o mapa claro de como I.A vai alavancar o negócio.
 
-**Win entregável:** Participantes usam um app que calcula automaticamente o impacto financeiro das tarefas selecionadas *(app a ser desenvolvido)*
-
-**Ponte:** "Agora que você sabe o que custa, vamos entender como funciona o sistema que vai resolver isso."
+**Apresentação + currículo completo do dia.**
 
 ---
 
-## ETAPA 1 — Base Quaia: O Ecossistema de IA *(90 min)*
+## BLOCO 1 — O que é I.A e Quais Existem *(~40 min)*
 
-**Problema que abre:** Você ouviu falar em ChatGPT, Claude, Gemini... mas não sabe o que usar pra quê, e acaba não usando nada direito.
+**O que cobre:**
+- O que é I.A — definição simples e acionável
+- O que você precisa saber para extrair resultado (sem precisar entender por dentro)
+- Visão geral do ecossistema: texto, imagem, áudio, vídeo, agentes
+- ChatGPT, Claude, Gemini, Perplexity — o que é cada um e quando usar
+- I.A de imagens: Midjourney, DALL-E, Sora, Leonardo
+- Outras ferramentas que valem atenção (ElevenLabs, HeyGen, Runway, Whisper)
+- Escolhendo a I.A certa: critério prático por caso de uso
 
-**Conteúdo:**
-- Como os modelos de linguagem funcionam — analogia simples, sem matemática
-- O que mudou com os modelos modernos (raciocínio, contexto longo, execução de tarefas)
-- Diferença entre ferramentas: quando usar cada uma
-- Escolhendo sua IA — critério por caso de uso
-- O que é contexto, memória e instrução — as três alavancas que você controla
-
-**Win entregável:** Prompt profissional criado + estrutura de contrato com a IA + 1 skill funcionando
-
-**Ponte:** "Você sabe como instruir a IA. Agora vamos fazer ela aprender como sua empresa funciona."
+**Win:** clareza total sobre o ecossistema — cada participante sabe qual ferramenta usar para cada situação.
 
 ---
 
-## ETAPA 2 — Fine-tuning e Contexto: "Sua IA, do seu jeito" *(90 min)*
+## BLOCO 2 — Comunicando com I.A *(~50 min)*
 
-**Problema que abre:** Quando você usa uma IA genérica, ela não sabe como sua empresa fala, quem é seu cliente, qual é seu produto. Você passa mais tempo corrigindo do que produzindo.
+**O que cobre:**
+- O que é um prompt e por que qualidade do input define qualidade do output
+- A estrutura do prompt perfeito: Contexto + Instrução + Formato + Restrições
+- Exemplos lado a lado: prompt fraco vs prompt forte
+- Os 10 mandamentos do prompt
+- Adições extras ao contexto: o que potencializa qualquer resposta
+- Janela de contexto: o que é, por que importa e como contornar
 
-**Conteúdo:**
-- O que é fine-tuning em termos práticos (sem código)
-- A diferença entre fine-tuning e contexto injetado — quando usar cada um
-- Como estruturar os dados da sua empresa: tom de voz, personas de cliente, produtos, processos
-- O que é um system prompt e como ele funciona como DNA da sua IA
-- Prática: estruturar o pacote de contexto da própria empresa
+**Prática:** cada participante constrói o prompt perfeito para uma tarefa recorrente da própria empresa.
 
-**Win entregável:** System prompt completo da empresa + pacote de contexto estruturado
-
-**Ponte:** "Você criou a identidade da sua IA. Agora vamos ver ela em ação no navegador."
-
----
-
-## ETAPA 3 — Claude Chrome: "IA no seu dia a dia de pesquisa" *(45 min — demonstração)*
-
-> **Formato:** Demonstração ao vivo. Os participantes assistem e entendem — não criam soluções nesta etapa.
-
-**Problema que abre:** Você passa horas lendo relatórios, analisando concorrentes, resumindo documentos. Isso pode ser feito em minutos.
-
-**Conteúdo:**
-- O que é Claude Chrome e como instalar
-- Demo ao vivo: resumir página, analisar concorrente, extrair cláusulas de contrato
-- Demo ao vivo: capturar conversa do WhatsApp Web e gerar resposta no tom da empresa
-- Demo ao vivo: navegar por partes específicas de um site e extrair dados
-- Como o system prompt da Etapa 2 se ativa dentro do Chrome
-
-**Resultado esperado:** Os participantes saem sabendo o que é possível e quando usar — a prática vem na rotina pós-imersão.
-
-**Ponte:** "Você viu a IA funcionando no navegador. Agora vamos ver ela funcionando como parte do time."
+**Win:** prompt profissional criado e testado ao vivo.
 
 ---
 
-## ETAPA 4 — Claude Cowork: "IA como colaborador fixo do time" *(60 min — demonstração)*
+## BLOCO 3 — Contratos e Utilização Avançada *(~35 min)*
 
-> **Formato:** Demonstração ao vivo. Os participantes assistem e entendem — não criam soluções nesta etapa.
+**O que cobre:**
+- O que é um contrato com I.A e como ele difere de um prompt
+- Anatomia de um bom contrato (5 partes)
+- Skills (Claude): tarefas padronizadas que a I.A executa sempre da mesma forma
+- Gems (Gemini): versões customizadas do Gemini com personalidade e contexto fixos
+- GPTs (ChatGPT): versões customizadas publicáveis e compartilháveis com o time
+- Quando usar cada um dependendo do ecossistema escolhido
 
-**Problema que abre:** Ferramentas são passivas — você precisa abrir e usar. Um coworker de IA é ativo — você delega, ele executa, você revisa.
-
-**Conteúdo:**
-- O que é trabalhar com IA como co-executor (não só consultor)
-- Como estruturar delegação: contexto + tarefa + formato de saída
-- Demo ao vivo — 5 fluxos reais:
-  1. Gerenciar e priorizar caixa de e-mails
-  2. Gerar relatório semanal a partir de dados
-  3. Documentar reunião e gerar ata estruturada
-  4. Criar proposta comercial a partir de briefing
-  5. Atendimento inicial no WhatsApp
-- Como treinar o time para aderir sem resistência
-
-**Resultado esperado:** Os participantes entendem a lógica de delegação e identificam onde aplicar — a implementação vem na rotina pós-imersão.
-
-**Ponte:** "Você viu a IA trabalhando como colaborador. Agora vamos ver ela criando apresentações do zero."
+**Win:** estrutura de contrato criada + 1 skill, Gem ou GPT configurado.
 
 ---
 
-## ETAPA 5 — Apresentações com IA: "Do zero ao slide em minutos" *(60 min)*
+## BLOCO 4 — Fine-tuning e Contexto *(~60 min)*
 
-**Problema que abre:** Criar uma apresentação profissional leva horas de design, organização e escrita. Isso acabou.
+**O que cobre:**
+- Fine-tuning vs contexto injetado — diferença prática e quando usar cada um
+- O que é um system prompt — o DNA da I.A da empresa
+- Leia na internet: como dar uma URL para a I.A ler e aprender a partir do conteúdo
+- Tom de voz: como configurar e por que é a variável mais impactante
+- Contexto: o que incluir para melhores resultados
+- Documentos a inserir: manuais, processos, scripts, FAQs
+- Anatomia completa de um system prompt (6 seções)
 
-**Conteúdo:**
+**Prática:** cada participante monta o system prompt da própria empresa ao vivo.
 
-### NotebookLM
-- O que é: ferramenta do Google que transforma documentos em materiais interativos
-- Casos de uso: resumir relatórios longos, criar guias de estudo, gerar podcast automático a partir de documentos da empresa
-- Demo ao vivo: upload de documento → geração de áudio overview + guia estruturado
+**Win:** system prompt completo da empresa — funcional, testado, pronto para usar nos próximos blocos.
 
-### Gamma
-- O que é: gerador de apresentações com IA — design + conteúdo + estrutura
-- Como funciona: você descreve o tema → Gamma cria slides completos
-- Casos de uso: proposta comercial, pitch para investidores, treinamento interno, relatório executivo
-- Demo ao vivo: criação de apresentação ao vivo na frente da sala
+---
 
-### ChatGPT / Claude / Gemini para PPTX
-- Como usar IA para gerar conteúdo estruturado de slides
-- Gemini + Google Slides: criação direta de apresentações integrada ao workspace
-- ChatGPT com Code Interpreter: gera arquivo PPTX via python-pptx
-- Claude: estrutura o roteiro e o conteúdo completo de cada slide para exportar
+## BLOCO 5 — Criando Apresentações com I.A *(~60 min)*
 
-**Prática:** Cada participante cria uma apresentação real (proposta, relatório ou treinamento) usando Gamma com o contexto da empresa da Etapa 2.
+**O que cobre:**
+- Gamma: gerador de apresentações com design automático — demo ao vivo
+- GPT com saída em PPTX: gerar arquivo PowerPoint real via Code Interpreter
+- NotebookLM: transformar documentos em materiais interativos e podcast automático — demo ao vivo
+- Via HTML: apresentações interativas geradas com código
+- Avançado com Skills: criar uma skill que gera apresentações no padrão da empresa
 
-**Win entregável:** Apresentação profissional criada em menos de 10 minutos — pronta para usar ou adaptar.
+**Prática:** cada participante cria uma apresentação real (proposta, relatório ou treinamento) usando Gamma com o system prompt da empresa.
 
-**Ponte:** "Você encerra o dia com apresentações que a IA criou. Amanhã você vai criar as ferramentas que a IA vai operar."
+**Win:** apresentação profissional criada em menos de 10 minutos.
+
+---
+
+## BLOCO 6 — Agentes de I.A *(~60 min)*
+
+**O que cobre:**
+- O que são agentes: I.A que age, não só responde
+- Dois tipos: agentes navegadores e agentes de computador
+- **Agentes navegadores:** Atlas, Claude no Chrome, Comet
+- **Agentes de computador:** Manus, Lovable, AIStudio, Claude Code, Codex
+- Comparativo: quando usar cada um
+
+**Resultado esperado:** os participantes entendem o que cada ferramenta faz e onde se encaixa no dia a dia. Claude Code é apresentado aqui como visão geral — o aprofundamento e a prática são no Dia 2.
+
+**Encerramento do Dia 1:** "Você parou de ver I.A como uma ferramenta de resposta. Amanhã você usa ela para construir."
 
 ---
 

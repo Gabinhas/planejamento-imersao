@@ -4,457 +4,329 @@
 
 ---
 
-# DIA 1 — Fundamentos e Uso
+# DIA 1 — I.A para Negócios
 
 ---
 
-## ETAPA 0 — Diagnóstico *(45 min | 20 slides)*
+## ABERTURA *(6 slides)*
 
-**Slide 1 — Título de abertura**
-"A era em que pequenas empresas têm o poder operacional das grandes."
-Nome do evento, data, cidade.
+**Slide 1 — Provocativo**
+"Você sente que pode extrair mais da Inteligência Artificial?"
+Visual limpo. Pergunta no centro. Sem resposta — só o silêncio da pergunta pairando na sala.
 
-**Slide 2 — Apresentação do facilitador**
-Foto + 3 linhas: quem é, o que construiu, por que está nessa sala.
-Não é currículo. É credibilidade.
+**Slide 2 — Segunda provocação**
+"Você acha que para aprender tudo que poderia te ajudar no dia a dia, demoraria muito?"
+Deixa a tensão crescer. As três perguntas juntas vão criar o estado certo.
 
-**Slide 3 — A pergunta do dia**
-"O que você faria com 20 horas a mais por semana para focar só no que faz a empresa crescer?"
-Deixa a pergunta no ar. Não precisa de resposta agora — vai ser respondida ao longo dos dois dias.
+**Slide 3 — Terceira provocação**
+"Você acredita que existem lacunas dentro do que você sabe sobre I.A?"
+Pausa. "Então estamos no lugar certo."
 
-**Slide 4 — O que você vai construir nos dois dias**
-Lista dos 7 artefatos concretos que cada pessoa vai criar.
-"Você não sai daqui sabendo mais. Você sai com coisas funcionando."
+**Slide 4 — O compromisso**
+"Então meu caro, meu compromisso é: que você saia daqui com todas as lacunas preenchidas, dominando as ferramentas certas e com o mapa claro de como a I.A vai alavancar o seu negócio."
 
-**Slide 5 — Como vai funcionar os dois dias**
-Horários, regras de energia, mentalidade necessária.
-"Você está aqui para fazer, não para assistir."
+**Slide 5 — Quem sou eu**
+Foto + bio do facilitador.
+O que construiu. O que aplica. Por que está qualificado para estar nessa sala.
 
-**Slide 6 — A virada que já está acontecendo**
-Empresas que adotaram IA já estão operando com a estrutura de uma empresa 5x maior — com o mesmo time.
-Isso não é tendência futura. Está acontecendo agora.
-
-**Slide 7 — O que isso significa em números reais**
-- Tarefas repetitivas: redução de 60–80% no tempo de execução
-- Conteúdo que levava 1 dia: 30 minutos
-- Atendimento que exigia 3 pessoas: 1 pessoa + IA
-- Relatórios semanais: gerados em tempo real, sem esforço humano
-
-**Slide 8 — A alavancagem que a IA entrega**
-Não é sobre fazer mais com mais. É sobre fazer mais com o mesmo.
-Mesma equipe. Mesma estrutura. Resultado multiplicado.
-
-**Slide 9 — A janela de oportunidade**
-Quem adota agora tem 2–3 anos de vantagem competitiva antes que isso vire padrão de mercado.
-Não é sobre ser o primeiro — é sobre não ser o último.
-
-**Slide 10 — O que separa empresas que crescem das que trabalham muito**
-As que crescem têm sistemas.
-As que trabalham muito têm pessoas fazendo trabalho de sistema.
-IA é o sistema que faltava.
-
-**Slide 11 — Dinâmica: mapeie suas tarefas**
-"Anote as 5 tarefas mais repetitivas do seu time. Para cada uma: tempo gasto, frequência semanal, quem executa."
-Timer visível na tela: 5 minutos.
-
-**Slide 12 — Nível 1: o que você resolve só com Claude**
-10 tipos de tarefa resolvíveis direto no chat:
-1. Redigir e-mails, propostas e comunicações internas
-2. Criar roteiros de conteúdo para redes sociais
-3. Resumir documentos e relatórios longos
-4. Análise SWOT de negócio ou produto
-5. Scripts de atendimento e vendas
-6. Revisar e melhorar textos existentes
-7. Onboarding textual de novos clientes
-8. Gerar ideias para campanhas e lançamentos
-9. Elaborar perguntas para entrevistas de contratação
-10. Criar políticas e procedimentos internos
-
-**Slide 13 — Nível 2: o que você resolve com Claude Chrome**
-10 tipos de tarefa resolvíveis no navegador:
-1. Analisar site e estratégia de concorrentes
-2. Resumir qualquer página da internet em 30 segundos
-3. Extrair dados de tabelas e relatórios online
-4. Monitorar notícias e tendências do setor
-5. Pesquisar fornecedores e comparar propostas
-6. Analisar reviews de clientes (Reclame Aqui, Google)
-7. Criar briefing de reunião a partir de pesquisa rápida
-8. Analisar perfis e estratégias de influenciadores
-9. Extrair cláusulas importantes de contratos em PDF
-10. Capturar e estruturar dados de sites e formulários
-
-**Slide 14 — Nível 3: o que você resolve com Claude Cowork**
-10 tipos de tarefa com IA como colaborador ativo:
-1. Gerenciar e priorizar caixa de e-mails
-2. Criar relatórios semanais automaticamente
-3. Fazer follow-up de clientes e leads
-4. Atendimento inicial no WhatsApp antes do humano entrar
-5. Triagem e categorização de documentos
-6. Acompanhar métricas e enviar alertas
-7. Documentar reuniões e gerar ata + próximos passos
-8. Onboarding automatizado de novos clientes
-9. Análise recorrente de dados de vendas
-10. Suporte interno ao time com base de conhecimento da empresa
-
-**Slide 15 — Nível 4: o que você cria com Claude Code**
-10 tipos de ferramenta que você pode construir:
-1. Dashboard de performance do negócio em tempo real
-2. Sistema de geração automática de propostas comerciais
-3. CRM personalizado com histórico de clientes
-4. Integração entre ferramentas (formulário → planilha → e-mail)
-5. Chatbot inteligente com base de conhecimento da empresa
-6. Sistema de agendamento online personalizado
-7. Automação financeira (notas, relatórios, alertas de fluxo)
-8. App de controle de estoque com alertas
-9. Plataforma de onboarding de novos colaboradores
-10. Mini-SaaS para resolver um problema específico do seu nicho
-
-**Slide 16 — App de diagnóstico**
-QR code / link do app.
-"Selecione as soluções que se aplicam à sua empresa. O app calcula o impacto financeiro automaticamente."
-*(app a ser desenvolvido)*
-
-**Slide 17 — A fórmula do impacto real**
-*(horas da tarefa × frequência semanal × 52 × custo/hora do colaborador)*
-Exemplo preenchido com números de uma empresa de 5 pessoas.
-"Esse número é o quanto você pode redirecionar para crescimento."
-
-**Slide 18 — O que você acabou de mapear**
-"Você acabou de identificar onde sua empresa pode ganhar velocidade, reduzir custo e alavancar resultado."
-Não é problema — é oportunidade esperando para ser capturada.
-
-**Slide 19 — Isso tudo começa agora**
-"Cada etapa daqui para frente resolve uma dessas oportunidades. Vamos começar."
-
-**Slide 20 — Ponte**
-"Agora que você sabe onde estão as oportunidades, vamos entender o sistema que vai capturá-las."
+**Slide 6 — O que vamos aprender**
+Visão geral do currículo completo:
+- O que é I.A e o que você precisa saber
+- Quais I.A existem e como escolher
+- Prompt perfeito e os 10 mandamentos
+- Janela de contexto e adições extras
+- Contratos com I.A
+- Utilização avançada: Skills, Gems, GPTs
+- Fine-tuning e contexto
+- System prompt, tom de voz, documentos
+- Criando apresentações com I.A
+- Agentes de I.A: navegadores e de computador
 
 ---
 
-## ETAPA 1 — Base Quaia: O Ecossistema de IA *(90 min | 20 slides)*
+## BLOCO 1 — O que é I.A e Quais Existem *(10 slides)*
 
-**Slide 1 — O que muda nesta etapa**
-"Existem dezenas de ferramentas de IA. Você vai sair daqui sabendo exatamente qual usar, quando e para quê — e já vai usar uma delas antes de sair desta etapa."
+**Slide 7 — O que é I.A**
+Definição simples: sistemas que aprendem padrões a partir de dados e geram respostas úteis.
+Analogia: "Um leitor que consumiu toda a internet e todo o conhecimento humano registrado — e responde com base nisso."
 
-**Slide 2 — Como um modelo de linguagem funciona**
-Analogia: "Imagine um leitor que consumiu toda a internet, todos os livros e todos os documentos já escritos. Quando você pergunta, ele responde com base em tudo isso."
+**Slide 8 — O que você precisa saber sobre I.A para extrair resultado**
+Você não precisa entender como funciona por dentro.
+Você precisa saber: o que pedir, como pedir e para qual ferramenta.
 
-**Slide 3 — O que mudou com os modelos modernos**
-Antes: autocomplete sofisticado.
-Agora: raciocínio encadeado, contexto longo, execução de tarefas em sequência.
-Essa diferença muda como você usa.
+**Slide 9 — O ecossistema atual: visão geral**
+Mapa visual das principais categorias: modelos de texto, imagem, áudio, vídeo, agentes.
+Foco desta imersão: modelos de texto e agentes.
 
-**Slide 4 — Os principais modelos hoje**
-Tabela simples: Claude, GPT-4, Gemini, Llama.
-Não é ranking — é diferenciação por caso de uso.
+**Slide 10 — ChatGPT**
+O que é. Para quê. Quando usar.
+Ponto forte: ecossistema amplo, plugins, geração de PPTX, uso massivo no mercado.
 
-**Slide 5 — Claude: o que ele faz melhor**
-Análise longa, escrita refinada, raciocínio complexo, integração com ferramentas (Code, Chrome, Cowork).
-Por que esta imersão usa Claude.
+**Slide 11 — Claude**
+O que é. Para quê. Quando usar.
+Ponto forte: raciocínio profundo, escrita refinada, janela de contexto longa, integração com ferramentas (Code, Chrome, Cowork).
 
-**Slide 6 — GPT: quando faz sentido**
-Ecossistema OpenAI, integrações específicas, casos onde performa melhor.
+**Slide 12 — Gemini**
+O que é. Para quê. Quando usar.
+Ponto forte: integração com Google Workspace, busca em tempo real, criação dentro do Docs e Slides.
 
-**Slide 7 — Gemini: quando faz sentido**
-Google Workspace, busca em tempo real, uso dentro de Docs e Gmail.
+**Slide 13 — Perplexity**
+O que é. Para quê. Quando usar.
+Ponto forte: pesquisa com fontes citadas, respostas atualizadas em tempo real — o Google que deveria existir.
 
-**Slide 8 — Escolhendo sua IA: a regra prática**
-"Use o que se integra melhor com onde você já trabalha. Para criar ferramentas do zero: Claude."
+**Slide 14 — I.A de imagens**
+Midjourney, DALL-E, Sora, Leonardo, Ideogram.
+Quando usar para negócios: criação de peças, mockups, identidade visual, conteúdo.
 
-**Slide 9 — As 3 alavancas que você controla**
-Visual: três pilares. Contexto / Instrução / Memória.
-"Quem domina as 3 alavancas multiplica o resultado por 10."
+**Slide 15 — Outras ferramentas que valem atenção**
+ElevenLabs (voz), HeyGen (vídeo com avatar), Runway (vídeo), Whisper (transcrição).
+Cada uma tem um caso de uso específico — não precisa usar tudo, precisa saber que existe.
 
-**Slide 10 — Alavanca 1: Contexto**
-Tudo que você coloca na conversa antes de fazer a pergunta.
-"Escreva um e-mail" vs "Escreva um e-mail para [cliente X] sobre [assunto Y] no tom [Z]."
+**Slide 16 — Escolhendo sua I.A: a regra prática**
+Critério único: use a que se integra melhor com onde você já trabalha.
+Para criar ferramentas do zero: Claude.
+Para pesquisa com fontes: Perplexity.
+Para Google Workspace: Gemini.
+Para o ecossistema mais amplo: ChatGPT.
 
-**Slide 11 — Alavanca 2: Instrução**
-Como você direciona o comportamento: formato, restrições, persona, objetivo.
-Exemplo de instrução fraca vs instrução forte — mesmo pedido, resultado diferente.
+---
 
-**Slide 12 — Alavanca 3: Memória**
-Como a IA retém informações sobre você e sua empresa entre conversas.
-Diferença entre memória de sessão e memória persistente. Como ativar no Claude.
+## BLOCO 2 — Comunicando com I.A *(8 slides)*
 
-**Slide 13 — Estrutura de um prompt de qualidade**
-Quatro partes: Contexto + Instrução + Formato de saída + Restrições.
-Template visual preenchido com exemplo real.
+**Slide 17 — O que é um prompt**
+Prompt = instrução que você dá para a I.A.
+A qualidade da resposta é proporcional à qualidade da instrução.
+"Lixo entra, lixo sai."
 
-**Slide 14 — Prática: construindo o prompt ideal para uma tarefa sua**
-"Escolha uma tarefa recorrente. Vamos construir o prompt juntos usando a estrutura de 4 partes."
-Facilitador faz ao vivo. Participantes replicam com caso próprio.
+**Slide 18 — A estrutura do prompt perfeito**
+4 partes: Contexto + Instrução + Formato de saída + Restrições.
+Cada parte remove uma ambiguidade. Quanto mais completo, mais preciso o resultado.
 
-**Slide 15 — O que é um contrato com a IA**
-Não é um prompt pontual. É um conjunto de regras que a IA segue sempre.
-Analogia: contrato de trabalho — você define escopo, tom e limitações.
+**Slide 19 — Exemplos de prompts fracos vs prompts fortes**
+Lado a lado: mesmo pedido, dois prompts diferentes, dois resultados completamente diferentes.
+Visual impactante — a diferença é óbvia.
 
-**Slide 16 — Anatomia de um bom contrato**
-Cinco partes: identidade da IA, contexto da empresa, regras de comportamento, formato padrão, limitações.
-Visual com exemplo preenchido.
+**Slide 20 — Os 10 mandamentos do prompt**
+1. Seja específico — vague in, vague out
+2. Dê contexto antes da instrução
+3. Defina o formato que quer receber
+4. Diga quem é a I.A nessa conversa
+5. Use exemplos quando puder
+6. Diga o que NÃO quer também
+7. Peça uma coisa por vez
+8. Itere — o primeiro resultado raramente é o final
+9. Salve os prompts que funcionam
+10. Trate como um colaborador, não como um Google
 
-**Slide 17 — O que é uma skill**
-Skill = tarefa específica que a IA executa de forma padronizada, sempre da mesma forma.
+**Slide 21 — Adições extras ao contexto**
+O que potencializa qualquer resposta:
+- Copiar e colar o texto do documento
+- Dar exemplos do resultado esperado
+- Informar o público-alvo da resposta
+- Indicar o tom exato que quer
+
+**Slide 22 — Janela de contexto**
+O que é: o limite de informação que a I.A consegue "segurar" em uma conversa.
+Por que importa: quando a conversa fica longa, ela começa a "esquecer" o início.
+Como contornar: resumir o contexto importante antes de continuar.
+
+**Slide 23 — Prática: construindo o prompt perfeito para uma tarefa sua**
+"Escolha uma tarefa recorrente. Aplique as 4 partes + pelo menos 3 mandamentos."
+Facilitador faz ao vivo. Participantes replicam. Timer: 8 minutos.
+
+**Slide 24 — Ponte**
+"Você sabe se comunicar com I.A. Agora vamos configurar ela para trabalhar especificamente para você."
+
+---
+
+## BLOCO 3 — Contratos e Utilização Avançada *(6 slides)*
+
+**Slide 25 — O que é um contrato com I.A**
+Não é um prompt pontual — é um conjunto de regras permanentes que a I.A segue sempre.
+Analogia: contrato de trabalho. Você define escopo, tom, limitações e expectativas.
+
+**Slide 26 — Anatomia de um bom contrato**
+Cinco partes: Identidade da I.A / Contexto da empresa / Regras de comportamento / Formato padrão / Limitações.
+Exemplo visual preenchido.
+
+**Slide 27 — Skills (Claude)**
+O que são: tarefas específicas que a I.A executa de forma padronizada, sempre da mesma forma.
 Exemplo: "Sempre que receber um briefing de cliente, gere uma proposta no template X."
+Como criar no Claude — passo a passo.
 
-**Slide 18 — Como criar uma skill no Claude**
-Passo a passo visual. Prática rápida: cada um cria 1 skill para a tarefa mais recorrente do dia.
+**Slide 28 — Gems (Gemini)**
+O que são: versões customizadas do Gemini com personalidade, contexto e instrução fixos.
+Equivalente às Skills no ecossistema Google.
+Como criar — passo a passo.
 
-**Slide 19 — Win desta etapa**
-"Você saiu daqui com seu primeiro prompt profissional, a estrutura do contrato da sua empresa com a IA e uma skill funcionando."
+**Slide 29 — GPTs (ChatGPT)**
+O que são: versões customizadas do ChatGPT com instruções, arquivos e ações configuradas.
+Pode ser publicado e compartilhado com o time.
+Como criar — passo a passo.
 
-**Slide 20 — Ponte**
-"Você sabe como instruir a IA. Agora vamos fazer ela aprender como sua empresa funciona — de verdade."
+**Slide 30 — Qual usar: Skills vs Gems vs GPTs**
+Tabela comparativa rápida por caso de uso.
+Regra: use o mesmo ecossistema da I.A que você já escolheu.
 
 ---
 
-## ETAPA 2 — Fine-tuning e Contexto *(90 min | 19 slides)*
+## BLOCO 4 — Fine-tuning e Contexto *(10 slides)*
 
-**Slide 1 — O que muda nesta etapa**
-"Imagine uma IA que já conhece sua empresa, seu cliente, seu tom — e responde como se fosse parte do time há anos. É isso que você vai criar agora."
+**Slide 31 — O que muda neste bloco**
+"Imagine uma I.A que já conhece sua empresa, seu cliente, seu tom — e responde como se fosse parte do time há anos. É isso que você vai criar agora."
 
-**Slide 2 — O que você ganha ao treinar a IA com sua empresa**
-Sem treinamento: você explica o contexto toda conversa, corrige o tom, ajusta o formato.
-Com treinamento: a IA já sabe. Você só pede.
+**Slide 32 — Fine-tuning vs contexto injetado**
+Fine-tuning: treinamento técnico do modelo com dados (caro, complexo).
+Contexto injetado via system prompt: mesmo resultado prático, sem custo técnico.
+Para 99% dos negócios: contexto injetado é suficiente.
 
-**Slide 3 — O que é fine-tuning em linguagem simples**
-"É como contratar um funcionário e dar a ele um treinamento intensivo sobre a empresa antes de ele começar."
+**Slide 33 — O que é um system prompt**
+"É o DNA da sua I.A. Invisível para o usuário final, mas define tudo: quem ela é, como ela fala, o que pode e não pode fazer."
 
-**Slide 4 — Fine-tuning vs Contexto injetado**
-Tabela: quando usar cada um, custo, complexidade, resultado prático.
-Conclusão: contexto injetado entrega o mesmo resultado sem custo técnico.
+**Slide 34 — Leia na internet**
+Como dar uma URL para a I.A ler e aprender a partir do conteúdo.
+Casos de uso: ler o site do concorrente, absorver documentação de uma ferramenta, aprender com artigos do setor.
+Demo ao vivo: colando URL → I.A resume, analisa e responde sobre o conteúdo.
 
-**Slide 5 — O que é um system prompt**
-"É o DNA da sua IA. Invisível para o usuário final, mas define tudo: quem ela é, como ela fala, o que pode e não pode fazer."
+**Slide 35 — Tom de voz**
+O que é e por que é a configuração mais impactante do system prompt.
+Antes e depois: mesma resposta, tom diferente — resultado completamente diferente.
+Como descrever o tom em palavras que a I.A entende.
 
-**Slide 6 — Anatomia de um system prompt completo**
-Seis seções: Identidade / Contexto da empresa / Tom de voz / Regras / Formato padrão / Limitações.
+**Slide 36 — Contexto da empresa**
+O que incluir: produto/serviço, cliente ideal, diferencial, objeções comuns, posicionamento.
+Como levantar esses dados em 10 minutos se não estão escritos.
 
-**Slide 7 — Seção 1: Identidade**
-Quem é essa IA? Qual é o papel dela? Como ela se apresenta?
-Exemplo preenchido ao vivo.
+**Slide 37 — Documentos a inserir**
+O que é importante para a I.A saber: manuais, processos, perguntas frequentes, scripts de venda.
+Formato ideal para cada tipo de documento.
 
-**Slide 8 — Seção 2: Contexto da empresa**
-O que a empresa faz, para quem, qual é o diferencial, qual é o posicionamento.
+**Slide 38 — Anatomia de um system prompt completo**
+Seis seções: Identidade / Contexto / Tom de voz / Regras / Formato padrão / Limitações.
+Exemplo visual preenchido com empresa fictícia.
 
-**Slide 9 — Seção 3: Tom de voz**
-Formal ou informal? Técnico ou acessível? Direto ou consultivo?
-Dois exemplos de resposta — tom errado vs tom correto para a mesma pergunta.
-
-**Slide 10 — Seção 4: Regras de comportamento**
-O que ela sempre faz. O que ela nunca faz.
-Exemplo: "Sempre ofereça uma próxima ação. Nunca invente informação sobre preço."
-
-**Slide 11 — Seção 5: Formato padrão de resposta**
-Bullet points ou parágrafos? Com exemplos ou sem? Curto ou detalhado?
-Isso define a experiência de quem usa no dia a dia.
-
-**Slide 12 — Seção 6: Limitações**
-O que a IA não responde. O que deve ser redirecionado ao humano.
-
-**Slide 13 — Os dados da sua empresa que importam**
-Checklist: produto/serviço, cliente ideal, tom de voz, objeções comuns, diferenciais, processos, preços.
-
-**Slide 14 — Como levantar esses dados se não estão escritos**
-Três perguntas: "O que você vende?" / "Para quem?" / "Por que compram de você e não do concorrente?"
-
-**Slide 15 — Prática: construindo seu pacote de contexto**
-"Abra o Claude. Vamos preencher as 6 seções do system prompt da sua empresa agora."
+**Slide 39 — Prática: montando o system prompt da sua empresa**
+"Abra o Claude. Vamos preencher as 6 seções agora."
 Facilitador faz com empresa fictícia. Participantes fazem com a própria.
+Timer: 20 minutos.
 
-**Slide 16 — Como testar se o system prompt está funcionando**
-Três perguntas-teste: uma sobre produto, uma sobre tom, uma sobre limitação.
-Se errar: como ajustar cada seção.
-
-**Slide 17 — System prompt não é estático**
-Cada erro que a IA cometer é uma adição ao system prompt.
-Analogia: manual de colaborador que evolui com a empresa.
-
-**Slide 18 — Win desta etapa**
-"Você criou o assistente que sua empresa nunca teve dinheiro para contratar."
-Artefato: system prompt completo + pacote de contexto.
-
-**Slide 19 — Ponte**
-"Você criou a identidade da sua IA. Agora vamos ver ela em ação no navegador."
+**Slide 40 — Ponte**
+"Você tem uma I.A configurada com a identidade da sua empresa. Agora vamos usá-la para criar apresentações do zero."
 
 ---
 
-## ETAPA 3 — Claude Chrome *(45 min — demonstração | 12 slides)*
+## BLOCO 5 — Criando Apresentações com I.A *(11 slides)*
 
-> Formato: facilitador demonstra ao vivo. Participantes assistem e anotam casos de uso para a própria empresa.
+**Slide 41 — O que muda neste bloco**
+"Apresentação profissional completa — design, estrutura e conteúdo — em menos de 5 minutos. Do zero ao slide. Sem designer."
 
-**Slide 1 — O que muda nesta etapa**
-"Pesquisa que levava um dia inteiro agora leva 10 minutos. Vamos ver isso acontecendo ao vivo — em sites reais, com dados reais."
+**Slide 42 — Gamma**
+Gerador de apresentações com I.A — design, conteúdo e estrutura ao mesmo tempo.
+Você descreve o tema → Gamma cria slides completos com visual profissional.
+Casos de uso: proposta comercial, pitch, treinamento, relatório executivo.
 
-**Slide 2 — O ganho semanal com Claude Chrome**
-Gestor médio gasta 6 horas/semana em pesquisa e leitura.
-Com Claude Chrome: menos de 1 hora. Isso é meio dia de trabalho devolvido toda semana.
+**Slide 43 — Como o Gamma usa o system prompt da sua empresa**
+Você cola o contexto criado no Bloco 4 no Gamma.
+A apresentação já sai no tom e com o posicionamento da empresa.
 
-**Slide 3 — O que é Claude Chrome**
-A extensão do Claude no navegador.
-Qualquer página aberta: a IA lê, analisa e age.
+**Slide 44 — Demo ao vivo: Gamma**
+Facilitador cria apresentação completa ao vivo.
+Tempo: menos de 5 minutos.
 
-**Slide 4 — Como o system prompt da sua empresa se ativa aqui**
-O contexto criado na Etapa 2 funciona dentro do Chrome.
-A IA que navega já sabe quem é sua empresa.
+**Slide 45 — GPT com saída em PPTX**
+Como usar o ChatGPT (com Code Interpreter) para gerar um arquivo PowerPoint real.
+Prompt → código → arquivo PPTX para baixar.
+Útil quando precisa de formato .pptx específico para o cliente.
 
-**Slide 5 — Demo: resumindo qualquer página em 30 segundos**
-Facilitador abre artigo longo → prompt → resumo em bullets.
-
-**Slide 6 — Demo: analisando um concorrente ao vivo**
-Abre site de concorrente.
-Prompt: "Analise proposta de valor, preços visíveis, diferenciais e pontos fracos."
-
-**Slide 7 — Demo: extraindo cláusulas de um contrato**
-PDF de contrato aberto no navegador.
-Prompt: "Extraia as cláusulas de multa, reajuste e rescisão."
-
-**Slide 8 — Demo: analisando reviews de clientes**
-Reclame Aqui ou Google Reviews de concorrente.
-Prompt: "Liste as 5 principais reclamações e o que revelam sobre a operação."
-
-**Slide 9 — Demo: capturando dados distribuídos em múltiplas páginas**
-Navegação em site de fornecedor.
-Resultado: lista consolidada de produtos e preços em segundos.
-
-**Slide 10 — Demo: agente no WhatsApp Web**
-Captura histórico de conversa.
-Prompt: "Com base nessa conversa e no contexto da minha empresa, gere a resposta ideal."
-
-**Slide 11 — O que você pode fazer com isso amanhã**
-Lista de aplicações imediatas por área: vendas, marketing, operações, compras, atendimento.
-"Anote 1 caso de uso para a sua empresa."
-
-**Slide 12 — Ponte**
-"Você viu a IA funcionando no navegador. Agora vamos ver ela funcionando como parte do seu time."
-
----
-
-## ETAPA 4 — Claude Cowork *(60 min — demonstração | 14 slides)*
-
-> Formato: facilitador demonstra ao vivo. Participantes assistem e mapeiam fluxos para a própria empresa.
-
-**Slide 1 — O que muda nesta etapa**
-"Imagine ter um colaborador disponível 24/7 que executa tarefas, não só responde perguntas. Que nunca falta, nunca erra de tom e custa zero. É isso que você vai ver agora."
-
-**Slide 2 — Usar IA vs Trabalhar com IA**
-Usar: você faz a tarefa com ajuda da IA.
-Trabalhar com: você delega a tarefa e gerencia o resultado.
-Essa diferença vale horas por semana — e é o que separa quem alavanca de quem só usa.
-
-**Slide 3 — O que é Claude Cowork**
-Definição direta. O que muda em relação ao Claude normal. Onde fica, como acessa.
-
-**Slide 4 — A estrutura de uma delegação eficiente**
-Três partes: Contexto + Tarefa + Formato de saída.
-Exemplo preenchido com caso real.
-
-**Slide 5 — O que a IA executa bem quando você delega**
-E-mails, relatórios, análises, documentos, rotinas, follow-ups, atas, propostas.
-
-**Slide 6 — Demo: gestão de e-mails**
-Caixa de 50 e-mails → prioridades + rascunhos de resposta em 5 minutos.
-
-**Slide 7 — Demo: relatório semanal automático**
-Dados de vendas da semana → relatório executivo formatado em 2 minutos.
-
-**Slide 8 — Demo: documentação de reunião**
-Transcrição curta → ata estruturada com próximos passos, responsáveis e prazos.
-
-**Slide 9 — Demo: proposta comercial**
-Briefing do cliente → proposta no template da empresa, no tom do system prompt.
-
-**Slide 10 — Demo: atendimento inicial via WhatsApp**
-Triagem inteligente antes do humano entrar. Tom e limite definidos pelo system prompt.
-
-**Slide 11 — O maior obstáculo: o time não adere**
-Por que acontece: medo de substituição, inércia, falta de clareza.
-Como quebrar cada um desses bloqueios.
-
-**Slide 12 — A regra para o time: não mude a ferramenta, mude a tarefa**
-Não peça para o time "aprender IA".
-Peça para o time "me entregue esse relatório usando IA".
-
-**Slide 13 — O que você pode implementar com isso amanhã**
-"Anote 1 fluxo de trabalho que você vai delegar para IA esta semana."
-
-**Slide 14 — Ponte**
-"Você viu a IA trabalhando como colaborador. Agora vamos ver ela criando apresentações do zero."
-
----
-
-## ETAPA 5 — Apresentações com IA *(60 min | 16 slides)*
-
-**Slide 1 — O que muda nesta etapa**
-"Apresentação profissional completa — design, estrutura e conteúdo — em menos de 5 minutos. Do zero ao slide. Sem designer, sem copywriter, sem esforço."
-
-**Slide 2 — As 3 ferramentas desta etapa**
-NotebookLM / Gamma / ChatGPT · Claude · Gemini para PPTX.
-Cada uma para um momento diferente.
-
-**Slide 3 — O que é NotebookLM**
+**Slide 46 — NotebookLM**
 Ferramenta do Google que transforma documentos em materiais interativos.
-Você carrega — ela organiza, resume, responde e até gera podcast.
+Upload de PDF, site, vídeo, áudio → resumo, guia de estudo, podcast automático.
+Animado ou não: o áudio overview gera um podcast com dois apresentadores falando sobre o documento.
 
-**Slide 4 — O que você pode colocar no NotebookLM**
-PDFs, Google Docs, sites, vídeos do YouTube, arquivos de áudio.
-Tudo vira uma base de conhecimento navegável.
-
-**Slide 5 — Casos de uso do NotebookLM para gestores**
-- Resumir relatório de 80 páginas em 5 minutos
-- Criar guia de onboarding a partir dos manuais da empresa
-- Gerar podcast automático de um documento técnico para o time ouvir no carro
-- Estudar contrato antes de reunião
-
-**Slide 6 — Demo ao vivo: NotebookLM**
+**Slide 47 — Demo ao vivo: NotebookLM**
 Upload de documento real → geração de áudio overview + guia estruturado.
 Resultado visível em tempo real.
 
-**Slide 7 — O que é Gamma**
-Gerador de apresentações com IA — design, conteúdo e estrutura ao mesmo tempo.
-Você descreve o tema → Gamma cria slides completos e bonitos.
+**Slide 48 — Via HTML**
+Como usar I.A para gerar apresentações em HTML — roda no navegador, sem instalar nada.
+Visual moderno, animações, interatividade.
+Prompt: "Crie uma apresentação em HTML sobre [tema] com [X slides]."
 
-**Slide 8 — Casos de uso do Gamma**
-- Proposta comercial para cliente
-- Pitch para investidores
-- Treinamento interno do time
-- Relatório executivo mensal
-- Apresentação de produto ou serviço
+**Slide 49 — Avançado com Skills**
+Como criar uma skill de "gerador de apresentações" que já sabe o tom, a estrutura e o template da empresa.
+Um prompt → apresentação no padrão da empresa, sempre.
 
-**Slide 9 — Como o Gamma usa o contexto da sua empresa**
-Você cola o system prompt criado na Etapa 2 no Gamma.
-A apresentação já sai no tom e com o posicionamento da empresa.
-
-**Slide 10 — Demo ao vivo: Gamma**
-Facilitador cria uma apresentação completa ao vivo na frente da sala.
-Tempo: menos de 5 minutos.
-
-**Slide 11 — Gerando PPTX com Claude e ChatGPT**
-Claude ou ChatGPT estruturam o roteiro completo: título de cada slide + conteúdo + notas do apresentador.
-Você exporta direto para o PowerPoint ou Google Slides.
-
-**Slide 12 — Gemini + Google Slides: integração direta**
-Gemini cria apresentações dentro do Google Workspace.
-Sem copiar e colar — a apresentação nasce no Slides.
-
-**Slide 13 — Quando usar cada ferramenta**
-Tabela rápida:
-- NotebookLM → processar documentos e gerar materiais de estudo
-- Gamma → criar apresentação do zero com design pronto
-- Claude/ChatGPT → roteiro detalhado para montar você mesmo
-- Gemini → apresentação direto no Google Slides
-
-**Slide 14 — Prática: criando uma apresentação real agora**
+**Slide 50 — Prática: crie uma apresentação agora**
 "Escolha um tema real: proposta para cliente, relatório do mês ou treinamento do time."
-Use Gamma com o contexto da sua empresa. Timer: 10 minutos.
+Use Gamma com o system prompt da sua empresa. Timer: 10 minutos.
 
-**Slide 15 — Win desta etapa**
-"Você criou uma apresentação profissional em menos de 10 minutos."
-Antes: meio dia de trabalho. Agora: uma instrução.
+**Slide 51 — Ponte**
+"Você cria apresentações em minutos. Agora vamos entender a fronteira mais avançada da I.A: os agentes."
 
-**Slide 16 — Encerramento do Dia 1**
-"Você saiu do Dia 1 com a identidade da sua IA criada, viu ao vivo o que ela é capaz de fazer e criou sua primeira apresentação com IA.
-Amanhã você constrói ferramentas que vão direto para o ar."
+---
+
+## BLOCO 6 — Agentes de I.A *(13 slides)*
+
+**Slide 52 — O que são agentes de I.A**
+Diferença fundamental: I.A que responde vs I.A que age.
+Agente = I.A que toma decisões, executa ações e completa objetivos de forma autônoma.
+"Você delega um objetivo — não uma tarefa."
+
+**Slide 53 — Dois tipos de agentes**
+Agentes navegadores: operam dentro do navegador — leem, clicam, preenchem.
+Agentes de computador: operam no computador inteiro — abrem programas, movem arquivos, executam tarefas.
+
+**Slide 54 — Agentes navegadores: o que fazem**
+Navegam em sites, preenchem formulários, fazem pesquisas, extraem dados, respondem mensagens.
+Tudo que você faz no navegador, eles fazem sozinhos.
+
+**Slide 55 — Atlas**
+Agente navegador da Anthropic (fabricante do Claude).
+Como funciona. Para quê usar. Demo de caso de uso.
+
+**Slide 56 — Claude no Chrome**
+A extensão do Claude operando como agente dentro do navegador.
+Como ativa o system prompt da empresa em qualquer site.
+Demo: análise de concorrente + resposta no WhatsApp Web.
+
+**Slide 57 — Comet**
+O navegador da Anthropic construído em torno do Claude como agente central.
+O que muda em relação a usar Claude dentro do Chrome.
+
+**Slide 58 — Agentes de computador: o que fazem**
+Controlam o computador inteiro: abrem apps, leem telas, digitam, clicam, executam fluxos completos.
+Nível acima dos navegadores — operam em qualquer programa.
+
+**Slide 59 — Manus**
+Agente de computador independente.
+Casos de uso: pesquisa profunda, criação de relatórios complexos, execução de fluxos multi-etapa.
+
+**Slide 60 — Lovable**
+Gerador de aplicativos com I.A — você descreve, ele constrói.
+Diferença para Claude Code: interface visual, mais acessível para não-técnicos.
+Ideal para: landing pages, apps simples, MVPs rápidos.
+
+**Slide 61 — AIStudio (Google)**
+Plataforma para experimentar e criar com modelos Gemini.
+Para quê usar: testar prompts avançados, criar agentes com Gemini, integrar com APIs Google.
+
+**Slide 62 — Claude Code e Codex**
+Claude Code (Anthropic): cria, executa e corrige código. Aprofundamento no Dia 2.
+Codex (OpenAI): equivalente da OpenAI para geração de código via API.
+A diferença na prática: Claude Code é mais autônomo e trabalha direto no seu projeto.
+
+**Slide 63 — Comparativo: quando usar cada agente**
+Tabela rápida por caso de uso:
+- Pesquisa online autônoma → Atlas / Perplexity
+- Operar no navegador → Claude Chrome / Comet
+- Criar apps sem código → Lovable
+- Fluxos complexos multi-etapa → Manus
+- Criar ferramentas com código → Claude Code
+- Experimentar com Gemini → AIStudio
+
+**Slide 64 — Encerramento do Dia 1**
+"Você saiu do Dia 1 sabendo o que existe, como usar e o que a I.A é capaz de fazer.
+Amanhã você para de ver e começa a construir."
 
 ---
 
